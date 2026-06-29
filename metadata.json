@@ -1,0 +1,8 @@
+{
+  "name": "Yiğit & Ceylin: Kalp Yolculuğu",
+  "description": "Yiğit ve Ceylin'in sevimli retro piksel-art macera ve aşk testi oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
